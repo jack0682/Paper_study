@@ -3,7 +3,8 @@
 [문서 목록](README.md). 아래 설정과 소스 관찰은 논의 시점의 기록입니다.
 최신 요청은 기존 정책·방법을 초기화한 것이므로 이 코드 구성이 새 구현의 의무사항은 아닙니다.
 
-다음 실행을 위한 순서와 완료 기준은 [환경 구축 계획](environment-setup-plan.md)을 따릅니다.
+요청한 장면 구현은 [Isaac Sim 장면 구축 계획](isaac-scene-plan.md)을 따릅니다.
+Coder/GPU 준비는 별도 [실행 기반 참고](environment-setup-plan.md)입니다.
 
 ## Coder 개발 환경
 

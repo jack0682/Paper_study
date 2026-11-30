@@ -7,8 +7,9 @@
 새 문헌 후보, 지그를 고려한 파지 조정, 학습 전 진단과 비교 실험을 구체화했습니다.
 이 제안도 정책 채택이나 성능 확인을 뜻하지 않습니다.
 
-실행은 [환경 구축 계획](environment-setup-plan.md)부터 시작합니다.
-Coder 복구, 전체 GPU 확인, 시뮬레이터 검사, 2배 ECC 장면과 학습 착수 기준을 정리했습니다.
+사용자가 요청한 환경 구축은 [Isaac Sim 내부 장면 구축 계획](isaac-scene-plan.md)입니다.
+로봇·빈·2배 ECC·지그 구성, 접촉 검증, reset과 학습 인터페이스를 먼저 만듭니다.
+별도의 [실행 기반 준비 계획](environment-setup-plan.md)은 Coder/GPU 준비 참고 자료입니다.
 
 목표는 **다양한 초기 파지 상태의 ECC를 손안에서 조정하여 지그에 안정적으로 넣는 것**입니다.
 직접 재현한 시뮬레이션 영상을 만들고, RX 팀의 ECC 빈피킹 업무와 연결하려는 목적에서 출발했습니다.
@@ -36,7 +37,8 @@ Coder 복구, 전체 GPU 확인, 시뮬레이터 검사, 2배 ECC 장면과 학�
 
 | 문서 | 내용 |
 | --- | --- |
-| [환경 구축 계획](environment-setup-plan.md) | 초기 자원 설정, Coder 복구, 영속 경로, 런타임·장면 검증과 완료 기준 |
+| [Isaac Sim 장면 구축 계획](isaac-scene-plan.md) | 실제 요청: 셀·자산·물리·공정·reset·학습 인터페이스 구현 순서 |
+| [실행 기반 준비 계획](environment-setup-plan.md) | Coder/GPU·영속 저장 등 실행 인프라 참고 |
 | [연구 방향 v1](research-direction.md) | POISE/DexSafe 검토, 지그에 맞는 최종 파지, 첫 진단 및 비교 실험 |
 | [논의 흐름과 결정 변경](discussion-history.md) | 영상 중심 탐색부터 RX 적용, 환경 실패, 질량·정책 변경까지 |
 | [작업과 시나리오](task-and-scenario.md) | 2배 스케일, 좌표계, 편심 정렬, 파지 다양성, 삽입 성공 정의 |
