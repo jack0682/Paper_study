@@ -30,3 +30,5 @@
 작업 브랜치는 `develop`에서 만들고, `develop`을 대상으로 PR을 열어 상대방에게 리뷰를 요청합니다.
 두 사람이 공유할 연구 기준점이 준비되면 `develop`에서 `main`으로 PR을 엽니다.
 커밋 sign-off와 로컬 검사 방법은 [기여 안내](CONTRIBUTING.md)에 있습니다.
+
+Isaac Sim 실행 환경은 [Coder용 Docker 이미지 빌드 안내](docs/isaac-sim.md)를 참고합니다.
