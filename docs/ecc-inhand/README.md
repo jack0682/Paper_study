@@ -3,8 +3,9 @@
 기준일: 2026-11-30, Asia/Seoul. 대화와 당시의 코드·문헌 점검을 정리한 설계 기록입니다.
 구현 완료 보고서나 실험 결과가 아닙니다.
 
-2026-12-01 후속 제안: [연구 방향 v1](research-direction.md).
-새 문헌 후보, 지그를 고려한 파지 조정, 학습 전 진단과 비교 실험을 구체화했습니다.
+2026-12-01 후속 제안: [연구 방향 v2](research-direction.md).
+[추가 문헌 조사](research-update.md)에서 Play2Perfect의 조립과 Sequential Dexterity의 단계 연결을 보완했습니다.
+[파일럿 실행 계약](pilot-protocol.md)은 단일 셀의 판정기·상태 기록·비교·학습 진입 조건을 정의합니다.
 이 제안도 정책 채택이나 성능 확인을 뜻하지 않습니다.
 
 사용자가 요청한 환경 구축은 [Isaac Sim 내부 장면 구축 계획](isaac-scene-plan.md)입니다.
@@ -44,7 +45,9 @@
 | [리뷰 반영 기록](review-response.md) | 코멘트별 판단·변경 위치·미확인 증거 |
 | [Isaac Sim 장면 구축 계획](isaac-scene-plan.md) | 실제 요청: 셀·자산·물리·공정·reset·학습 인터페이스 구현 순서 |
 | [실행 기반 준비 계획](environment-setup-plan.md) | Coder/GPU·영속 저장 등 실행 인프라 참고 |
-| [연구 방향 v1](research-direction.md) | POISE/DexSafe 검토, 지그에 맞는 최종 파지, 첫 진단 및 비교 실험 |
+| [연구 방향 v2](research-direction.md) | 지그에 맞는 최종 파지, 조건부 학습 구성과 비교 실험 |
+| [추가 문헌 조사](research-update.md) | Play2Perfect·Sequential Dexterity·IndustReal의 적용 범위와 코드 확인 수준 |
+| [파일럿 실행 계약](pilot-protocol.md) | 단일 셀 산출물·음성 사례·handoff 데이터·파지 선택 비교·진행 판단 |
 | [논의 흐름과 결정 변경](discussion-history.md) | 영상 중심 탐색부터 RX 적용, 환경 실패, 질량·정책 변경까지 |
 | [작업과 시나리오](task-and-scenario.md) | 2배 스케일, 좌표계, 편심 정렬, 파지 다양성, 삽입 성공 정의 |
 | [논문 비교](literature.md) | 초기 데모 후보와 작업 관련 논문, 재현·이식의 한계 |
